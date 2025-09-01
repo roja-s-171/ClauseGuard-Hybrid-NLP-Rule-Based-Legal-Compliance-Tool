@@ -1,0 +1,1 @@
+# ClauseGuard-Hybrid-NLP-Rule-Based-Legal-Compliance-Tool
